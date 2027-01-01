@@ -10,3 +10,5 @@ plotly
 psutil
 streamlit
 jupyterlab
+ipykernel
+joblib

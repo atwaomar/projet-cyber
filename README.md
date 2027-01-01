@@ -9,6 +9,7 @@ sudo apt update && sudo apt install -y python3-venv unzip
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+python -m ipykernel install --user --name projet-cyber --display-name "Python (projet-cyber)"
 ```
 
 ## Il faut installer soit même le dataset et le dézipper via le lien du sujet : 
